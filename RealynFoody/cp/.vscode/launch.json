@@ -1,0 +1,8 @@
+{
+    "type": "java",
+    "name": "Java",
+    "request": "launch", // <--- CHANGE THIS LINE
+    "mainClass": "Game", // <--- ADD/VERIFY THIS LINE (Use your main class name)
+    // You may also need to specify the project name, depending on your setup.
+    "projectName": "FOOD_DROP" // <--- ADD/VERIFY THIS LINE
+}
